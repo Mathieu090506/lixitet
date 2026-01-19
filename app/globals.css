@@ -1,0 +1,84 @@
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+
+/* Force Rebuild 3 - Tet Red Theme */
+
+:root {
+  --background: #0f766e;
+  /* Deep Teal */
+  --foreground: #fef3c7;
+  /* Pale Gold Text */
+}
+
+html {
+  overflow-y: auto;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Arial', sans-serif;
+  overflow-x: hidden;
+  overflow-y: auto;
+  min-height: 100vh;
+}
+
+/* Festive Emerald/Teal Gradient Theme (Xanh Ngọc) */
+.bg-luxury-pattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Fresh Teal Gradient */
+  background: radial-gradient(circle at center, #2dd4bf 0%, #0f766e 40%, #042f2e 100%);
+  z-index: -2;
+}
+
+/* Gold Pattern Overlay */
+.bg-luxury-pattern::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(#fbbf24 1px, transparent 1px);
+  background-size: 35px 35px;
+  opacity: 0.15;
+  z-index: -1;
+  pointer-events: none;
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100vw;
+  height: 100vh;
+  /* Center Glow */
+  background: radial-gradient(circle, rgba(45, 212, 191, 0.2) 0%, transparent 70%);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.writing-vertical-rl {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+/* 3D Flip Utilities */
+.preserve-3d {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
